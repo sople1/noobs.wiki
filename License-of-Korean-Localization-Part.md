@@ -10,7 +10,7 @@ To the extent possible under law, Seongsu Yoon has waived all copyright and rela
 **Warning: You must check what Other Part of NOOBS has another License. Because I want to use and improve this by many people using this way, but some other developers/copyrighters may don't want in this way.**
 
 
-* for Korean:
+### for Korean:
 
 
 ![CC0](http://i.creativecommons.org/p/zero/1.0/88x31.png)
